@@ -1,0 +1,13 @@
+# Convenience stack for local development: just MongoDB.
+# Run the backend and frontend on the host (see README).
+services:
+  mongo:
+    image: mongo:7
+    container_name: onboarding-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:
